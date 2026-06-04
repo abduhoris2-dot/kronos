@@ -1,0 +1,515 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+img {
+    display: block;
+}
+
+a {
+    text-decoration-line: none;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-block: 0;
+}
+
+.container {
+    width: 1240px;
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+
+.hea-box{
+    background-color:rgba(42, 128, 134, 1);
+}
+
+.box-list{
+    margin-right: 120px;
+    color: #fff;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.box-link1{
+    position: absolute;
+    right: 150px;
+    
+}
+
+
+.box-link2{
+    position: absolute;
+    right: 60px;
+
+}
+
+.body{
+    font-size: 15px;
+}
+
+
+.section{
+    padding-top: 100px;
+    background-color:rgba(42, 128, 134, 1) ;
+    
+}
+
+.section-card{
+    display: flex;
+    gap: 80px;
+}
+
+.section-box-list{
+
+    color: white;
+
+}
+
+
+
+.section-box-button{
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 20px;
+    width: 180px;
+    height: 40px;
+    color:rgba(42, 128, 134, 1) ;
+
+}
+
+.card-box-list{
+    display: flex;
+    align-items: center;
+    margin-left: 150px;
+    gap: 160px;
+}
+
+
+card-box-img{
+    display: flex;
+}
+
+.card-box-img-link1{
+    position: absolute;
+    left: 410px;
+}
+
+
+.card-box-img-link2{
+    position: absolute;
+    left: 800px;
+}
+
+
+
+
+.card-box-img-link3{
+    position: absolute;
+    left: 1200px;
+}
+
+.title-list{
+    display: flex;
+    
+    gap: 800px;
+}
+
+.title-link-box1{
+    color:rgba(42, 128, 134, 1) ;
+}
+
+.title-link-box2{
+    color: rgba(42, 128, 134, 1);
+}
+.title-list2{
+    margin-top: 80px;
+}
+
+.title-button{
+    border-color: rgba(42, 128, 134, 1);
+    background-color:white ;
+    border-radius: 200px;
+    width: 260px;
+    height: 40px;
+}
+
+.title-link-img1{
+    border-radius: 20px;
+    color: rgb(131, 129, 129);
+    width: 300px;
+    height: 250px;
+}
+
+.box-title-link1{
+    display: flex;
+}
+
+.oure{
+    position: absolute;
+    top: 1570px;
+    right: 420px;
+}
+
+.absolut-1{
+    position: absolute;
+    left: 400px;
+    top: 1890px;
+}
+
+.absolut-2{
+    position: absolute;
+    left: 800px;
+    top: 1890px;
+}
+
+.absolut-3{
+    position: absolute;
+    left: 1230px;
+    top: 1890px;
+}
+.fikimgrr{
+    position: absolute;
+    top: 3320px;
+    right: 340px;
+}
+.absolut-4{
+    position: absolute;
+    left: 400px;
+    top:  2220px;
+}
+
+
+
+.absolut-5{
+    position: absolute;
+    left: 800px;
+    top: 2220px;
+    
+}
+.img-arow{
+    
+}
+
+
+.absolut-6{
+    position: absolute;
+    left: 1230px;
+    top: 2220px;
+}
+
+.section{
+    padding-bottom: 50px;
+}
+
+.fikimgr{
+    position: absolute;
+    top: 3370px;
+    left: 1150px;
+}
+
+.h2{
+    color: white;
+}
+
+.panda{
+    position: absolute;
+    top: 100px;
+
+    right: 200px;
+}
+
+.gorilla{
+    top: 1300px;
+    left: 300px;
+}
+
+.section{
+    padding-bottom: 200px;
+}
+.title-list2{
+    display: flex;
+    gap: 140px;
+}
+
+.pen-link{
+    position: absolute;
+    top: 2250px;
+    left: 1400px;
+}
+
+.section3{
+    margin-top: 200px;
+}
+
+.section3-card2{
+    position: absolute;
+    top: 2600px;
+}
+
+.section3-box-card-1{
+    color: #fff;
+    position: absolute;
+    top:2660px ;
+}
+
+
+.img-arow{
+    position: absolute;
+    top: 2000px;
+    left: 1400px;
+}
+
+
+.h3{
+    color: rgba(13, 68, 77, 1) ;
+}
+
+.img-fikr{
+    position: absolute;
+    top: 3388px;
+    right: 340px
+    ;
+}
+
+.footer{
+    margin-top :100px;
+}
+
+.section3-box-card-2{
+    position: absolute;
+    top:2670px ;
+    left: 1180px;
+}
+
+.tree{
+    position: absolute;
+    top:2990px;
+}
+
+.main-section-card-list{
+    display: flex;
+}
+
+
+.main-section-card-link1{
+    position: absolute;
+    top: 2800px;
+    left: 200px;
+}
+
+.main-section-card-link2{
+    position: absolute;
+    top: 2800px;
+    left: 650px;
+}
+
+.main-section-card-link3{
+    position: absolute;
+    top: 2800px;
+    left: 1100px;
+}
+
+.Arow{
+    position: absolute;
+    top: 2890px;
+    left: 400px;
+}
+
+.section-div1{
+    position: absolute;
+    top: 2890px;
+    left:290px ;
+}
+
+.section-div2{
+    position: absolute;
+    top: 2890px;
+    left: 740px;
+}
+
+.section-div3{
+    position: absolute;
+    top: 2890px;
+    left: 1190px;
+}
+
+.main3-link2{
+    color: rgba(13, 68, 77, 1);
+}
+
+
+
+
+.main-section-card-link1{
+    color: #fff;
+}
+
+.main-section-card-link2{
+    color: #fff;
+}
+
+.main-section-card-link3{
+    color: #fff;
+}
+
+.section-main-content{
+    margin-top: 150px;
+}
+
+
+.section-btn{ 
+    background-color: #fff;
+    
+    border-color: rgba(42, 128, 134, 1);
+    border-radius: 50px;
+    width: 250px;
+    height: 50px;
+}
+
+.main3-link1{
+
+    display: flex;
+    align-items: center;
+    color: rgba(42, 128, 134, 1);
+
+
+}
+
+.main3-list{
+    display: flex;
+    align-items:center ;
+    justify-content: space-between;
+
+    gap: 800px;
+
+    margin-bottom: 60px;
+}
+
+.main3-link1{
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.conect-list{
+    display: flex;
+   gap: 10px;
+    gap:80px;
+}
+
+
+
+
+.footer-box-list{
+    display: flex;
+}
+
+
+.footer-p{
+    position: absolute;
+    right: 20px;
+}
+
+.main3-link1{
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+.yure{
+    position: absolute;
+    top: 1620px;
+    right: 430px;
+}
+.conect-link2
+
+.sectionend-mode{
+    margin-bottom: 200px;
+}
+
+
+.conect-link3{
+    position: absolute;
+   
+}
+
+
+.contect1{
+    
+}
+
+
+.conect-img1{
+position: absolute;
+left: 300px;
+}
+
+
+.conect-img2{
+position: absolute;
+left: 700px;
+}
+
+
+.conect-img3{
+position: absolute;
+right: 340px;
+}
+
+
+.conect-ul{
+    display: flex;
+}
+
+conect-img1
+
+.section3{
+    margin-bottom: 400px;
+}
+
+.sectionend-mode{
+    margin-top: 100px;
+}
+
+.card-end-list{
+    display: flex;
+    gap: 120px;
+}
+
+.hr{
+    margin-top: 150px;
+}
+
+.footer{
+    background-color: rgba(42, 128, 134, 1);
+}
+
+
+.footer-p{
+    color: #fff;
+}
+
+
+.footer-link{
+    color: #fff;
+}
+
+.footer-box-list{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+.pen{
+    position: absolute;
+
+}

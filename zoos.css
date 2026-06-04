@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+img {
+    display: block;
+}
+
+a {
+    text-decoration-line: none;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-block: 0;
+}
+
+.container {
+    width: 1240px;
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+
+.h2{
+    color: white;
+}
+
+
+.header-main{
+    background-color:rgba(42, 128, 134, 1) ;
+
+    margin-bottom: 100PX;
+}
+
+.header-box{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-list{
+    display: flex;
+    gap: 40px;
+}
+
+.header2-list{
+    margin-left: 400px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.footer{
+    background-color:rgba(42, 128, 134, 1)  ;
+}
+
+.box-btn2{
+    position: absolute;
+    right: 20px;
+    top: 230px;
+}
+
+.box-btn1{
+    position: absolute;
+    top: 230px;
+    right: 80px;
+}
+.section-one-box{
+    display: flex;
+    gap: 20px;
+}
+
+
+.box-content{
+    display: flex;
+    align-items: center;
+}
+
+.screen{
+    position: absolute;
+    top: 330px;
+    left: 320px;
+}
+
+.top1{
+    position: absolute;
+    top:980px;
+    left: 320px;
+}
+
+.section-new{
+    margin-bottom: 700px;
+}
+
+
+.section-text{
+    margin-top: 300px;
+    margin-bottom: 300px;
+}
+
+.sextion-link{
+    color: rgba(13, 68, 77, 1) ;
+}
+
+.bacround{
+    
+}
+
+.bacround2{
+    position: absolute;
+    top: 1100px;
+}
+
+
+.footer-link-box{
+    color: white;
+    position: absolute;
+    right: 20px;
+}
+
+.information{
+    color: rgba(13, 68, 77, 1);
+}
+
+.boxxed{
+    color:  rgba(13, 68, 77, 1);
+}
+
+.frame{
+    position: absolute;
+    left: 470px;
+    top: 1410px;
+
+}
+
+.fxxd{
+    display: flex;
+}
+
+

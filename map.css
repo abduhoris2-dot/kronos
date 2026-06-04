@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+img {
+    display: block;
+}
+
+a {
+    text-decoration-line: none;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-block: 0;
+}
+
+.container {
+    width: 1240px;
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+
+.header-main{
+    background-color: rgba(42, 128, 134, 1);
+}
+
+.h2{
+    color: white;
+}
+
+.header-box-list{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.search{
+    position: absolute;
+    right: 30px;
+    top: 20px;
+}
+
+.search{
+    position: absolute;
+    right: 120px;
+    top: 20px;
+}
+
+.gorillas{
+    position: absolute;
+    top: 901px;
+    left: 745px;
+
+
+
+}
+
+
+.aligators{
+    position: absolute;
+    top: 777px;
+    left: 370px;
+}
+
+.Pandas{
+    position: absolute;
+    top: 778px;
+    right: 380px;
+}
+
+
+.eagles{
+    position: absolute;
+    top: 700px;
+    left: 207px;
+}
+
+
+
+.ak{
+    position: absolute;
+    right: 50px;
+    top: 20px;
+}
+
+.section-main{
+    padding-top: 60px;
+}
+
+.main{
+    background-color: rgba(42, 128, 134, 1);
+}
+
+.h2{
+    color: white;
+}
+
+.footer-box-list{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.footer-card{
+    position: absolute;
+    right: 25px;
+}
